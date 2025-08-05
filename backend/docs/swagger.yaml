@@ -1,0 +1,300 @@
+openapi: 3.0.0
+info:
+  title: Fashion Store API
+  description: |
+    This is the API documentation for the Fashion Store e-commerce platform.
+    It provides endpoints for managing products, users, orders, and more.
+  version: 1.0.0
+  contact:
+    name: API Support
+    email: support@fashionstore.com
+    url: https://fashionstore.com/support
+  license:
+    name: MIT
+    url: https://opensource.org/licenses/MIT
+servers:
+  - url: http://localhost:5000/api/v1
+    description: Development server
+  - url: https://api.fashionstore.com/api/v1
+    description: Production server
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    Error:
+      type: object
+      properties:
+        success:
+          type: boolean
+          example: false
+        error:
+          type: string
+          description: Error message
+        stack:
+          type: string
+          description: Error stack trace (development only)
+    User:
+      type: object
+      properties:
+        _id:
+          type: string
+          format: uuid
+          description: The auto-generated ID of the user
+        name:
+          type: string
+          minLength: 2
+          maxLength: 50
+        email:
+          type: string
+          format: email
+        role:
+          type: string
+          enum: [user, admin]
+          default: user
+        isEmailVerified:
+          type: boolean
+          default: false
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+      required:
+        - name
+        - email
+        - password
+    Product:
+      type: object
+      properties:
+        _id:
+          type: string
+          format: uuid
+        name:
+          type: string
+        description:
+          type: string
+        price:
+          type: number
+          format: float
+        category:
+          type: string
+        brand:
+          type: string
+        countInStock:
+          type: integer
+          minimum: 0
+        rating:
+          type: number
+          minimum: 0
+          maximum: 5
+        numReviews:
+          type: integer
+          minimum: 0
+        images:
+          type: array
+          items:
+            type: string
+            format: uri
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+    Order:
+      type: object
+      properties:
+        _id:
+          type: string
+          format: uuid
+        user:
+          $ref: '#/components/schemas/User'
+        orderItems:
+          type: array
+          items:
+            type: object
+            properties:
+              name:
+                type: string
+              qty:
+                type: integer
+              image:
+                type: string
+                format: uri
+              price:
+                type: number
+              product:
+                type: string
+                format: uuid
+        shippingAddress:
+          type: object
+          properties:
+            address:
+              type: string
+            city:
+              type: string
+            postalCode:
+              type: string
+            country:
+              type: string
+        paymentMethod:
+          type: string
+        paymentResult:
+          type: object
+          properties:
+            id:
+              type: string
+            status:
+              type: string
+            update_time:
+              type: string
+            email_address:
+              type: string
+        itemsPrice:
+          type: number
+        taxPrice:
+          type: number
+        shippingPrice:
+          type: number
+        totalPrice:
+          type: number
+        isPaid:
+          type: boolean
+          default: false
+        paidAt:
+          type: string
+          format: date-time
+        isDelivered:
+          type: boolean
+          default: false
+        deliveredAt:
+          type: string
+          format: date-time
+        status:
+          type: string
+          enum: [pending, processing, shipped, delivered, cancelled]
+          default: pending
+        statusHistory:
+          type: array
+          items:
+            type: object
+            properties:
+              status:
+                type: string
+              timestamp:
+                type: string
+                format: date-time
+              notes:
+                type: string
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+  responses:
+    UnauthorizedError:
+      description: Access token is missing or invalid
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    NotFound:
+      description: The specified resource was not found
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+    ValidationError:
+      description: Validation error occurred
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+  parameters:
+    pageParam:
+      in: query
+      name: page
+      schema:
+        type: integer
+        default: 1
+        minimum: 1
+      description: Page number
+    limitParam:
+      in: query
+      name: limit
+      schema:
+        type: integer
+        default: 10
+        minimum: 1
+        maximum: 100
+      description: Number of items per page
+    sortParam:
+      in: query
+      name: sort
+      schema:
+        type: string
+        enum: [newest, oldest, price_asc, price_desc, name_asc, name_desc]
+        default: newest
+      description: Sort order
+    searchParam:
+      in: query
+      name: search
+      schema:
+        type: string
+      description: Search term
+    categoryParam:
+      in: query
+      name: category
+      schema:
+        type: string
+      description: Filter by category
+    brandParam:
+      in: query
+      name: brand
+      schema:
+        type: string
+      description: Filter by brand
+    priceGteParam:
+      in: query
+      name: price[gte]
+      schema:
+        type: number
+        minimum: 0
+      description: Minimum price
+    priceLteParam:
+      in: query
+      name: price[lte]
+      schema:
+        type: number
+        minimum: 0
+      description: Maximum price
+    ratingParam:
+      in: query
+      name: rating
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 5
+      description: Minimum rating (1-5)
+security:
+  - bearerAuth: []
+tags:
+  - name: Auth
+    description: Authentication and user management
+  - name: Products
+    description: Product management
+  - name: Orders
+    description: Order management
+  - name: Users
+    description: User management
+  - name: Reviews
+    description: Product reviews
+  - name: Payments
+    description: Payment processing
+  - name: Admin
+    description: Admin operations

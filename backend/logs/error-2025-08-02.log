@@ -1,0 +1,812 @@
+2025-08-02 00:02:25 [31merror[39m: D:\AA Work\Ecom\backend\utils\redis.js:178
+const redisClient = new RedisClient();
+      ^
+
+SyntaxError: Identifier 'redisClient' has already been declared
+    at wrapSafe (node:internal/modules/cjs/loader:1469:18)
+    at Module._compile (node:internal/modules/cjs/loader:1491:20)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\authMiddleware.js:6:21)
+2025-08-02 00:02:25 [31merror[39m: D:\AA Work\Ecom\backend\utils\redis.js:178
+const redisClient = new RedisClient();
+      ^
+
+SyntaxError: Identifier 'redisClient' has already been declared
+    at wrapSafe (node:internal/modules/cjs/loader:1469:18)
+    at Module._compile (node:internal/modules/cjs/loader:1491:20)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\authMiddleware.js:6:21)
+2025-08-02 00:02:52 [31merror[39m: D:\AA Work\Ecom\backend\utils\redis.js:178
+const redisClient = new RedisClient();
+      ^
+
+SyntaxError: Identifier 'redisClient' has already been declared
+    at wrapSafe (node:internal/modules/cjs/loader:1469:18)
+    at Module._compile (node:internal/modules/cjs/loader:1491:20)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\authMiddleware.js:6:21)
+2025-08-02 00:02:52 [31merror[39m: D:\AA Work\Ecom\backend\utils\redis.js:178
+const redisClient = new RedisClient();
+      ^
+
+SyntaxError: Identifier 'redisClient' has already been declared
+    at wrapSafe (node:internal/modules/cjs/loader:1469:18)
+    at Module._compile (node:internal/modules/cjs/loader:1491:20)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\authMiddleware.js:6:21)
+2025-08-02 00:07:42 [31merror[39m: ReferenceError: Cannot access 'config' before initialization
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\config\config.js:52:19)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\utils\redis.js:2:16)
+2025-08-02 00:07:42 [31merror[39m: ReferenceError: Cannot access 'config' before initialization
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\config\config.js:52:19)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\utils\redis.js:2:16)
+2025-08-02 00:08:07 [31merror[39m: D:\AA Work\Ecom\backend\middleware\errorHandler.js:118
+};
+^
+
+SyntaxError: Unexpected token '}'
+    at wrapSafe (node:internal/modules/cjs/loader:1469:18)
+    at Module._compile (node:internal/modules/cjs/loader:1491:20)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:10:36)
+2025-08-02 00:08:31 [31merror[39m: D:\AA Work\Ecom\backend\middleware\errorHandler.js:120
+};
+^
+
+SyntaxError: Unexpected token '}'
+    at wrapSafe (node:internal/modules/cjs/loader:1469:18)
+    at Module._compile (node:internal/modules/cjs/loader:1491:20)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:10:36)
+2025-08-02 00:11:15 [31merror[39m: Error: Cannot find module 'celebrate'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:3:30)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:15:52 [31merror[39m: Error: Cannot find module 'celebrate'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:3:30)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:16:10 [31merror[39m: Error: Cannot find module 'celebrate'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:3:30)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:17:15 [31merror[39m: Error: Cannot find module 'celebrate'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:3:30)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:23:43 [31merror[39m: Error: Cannot find module 'celebrate'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:3:30)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:23:43 [31merror[39m: Error: Cannot find module 'celebrate'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:3:30)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:23:59 [31merror[39m: Error: Cannot find module 'celebrate'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:3:30)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:23:59 [31merror[39m: Error: Cannot find module 'celebrate'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:3:30)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:24:05 [31merror[39m: Error: Cannot find module 'celebrate'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:3:30)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:24:25 [31merror[39m: Error: Cannot find module 'express-validation'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:4:29)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:24:25 [31merror[39m: Error: Cannot find module 'express-validation'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:4:29)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:24:55 [31merror[39m: Error: Cannot find module 'express-validation'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:4:29)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:24:55 [31merror[39m: Error: Cannot find module 'express-validation'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:4:29)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:25:33 [31merror[39m: Error: Cannot find module 'express-validation'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:4:29)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:25:33 [31merror[39m: Error: Cannot find module 'express-validation'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:4:29)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:25:45 [31merror[39m: Error: Cannot find module 'express-validation'
+Require stack:
+- D:\AA Work\Ecom\backend\middleware\errorHandler.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\middleware\errorHandler.js:4:29)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 00:26:49 [31merror[39m: ReferenceError: notFound is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:56:9)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 00:27:28 [31merror[39m: ReferenceError: notFound is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:56:9)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 00:27:40 [31merror[39m: ReferenceError: notFound is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:56:9)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 00:28:23 [31merror[39m: ReferenceError: notFound is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:56:9)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 00:28:41 [31merror[39m: ReferenceError: securityHeaders is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:103:9)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 00:28:41 [31merror[39m: ReferenceError: config is not defined
+    at Server.<anonymous> (D:\AA Work\Ecom\backend\server.js:76:63)
+    at Object.onceWrapper (node:events:632:28)
+    at Server.emit (node:events:530:35)
+    at emitListeningNT (node:net:1950:10)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+2025-08-02 00:29:13 [31merror[39m: ReferenceError: securityHeaders is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:102:9)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 00:29:13 [31merror[39m: Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:74:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 00:30:28 [31merror[39m: ReferenceError: securityHeaders is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:106:9)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 08:51:51 [31merror[39m: ReferenceError: securityHeaders is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:106:9)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 08:52:48 [31merror[39m: ReferenceError: sanitizeRequest is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:110:9)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 08:53:27 [31merror[39m: ReferenceError: sanitizeRequest is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:110:9)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 08:53:49 [31merror[39m: ReferenceError: compression is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:126:5)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 08:54:17 [31merror[39m: ReferenceError: publicLimiter is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:130:9)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 08:54:36 [31merror[39m: TypeError: app.use() requires a middleware function
+    at Function.use (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:217:11)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:131:5)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 08:55:35 [31merror[39m: ReferenceError: path is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:143:24)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 08:56:25 [31merror[39m: ReferenceError: YAML is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:148:27)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 08:56:37 [31merror[39m: ReferenceError: products is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:156:34)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 08:56:44 [31merror[39m: ReferenceError: products is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:157:34)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 08:56:52 [31merror[39m: Error: Cannot find module './routes/settings'
+Require stack:
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:19:18)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 08:57:07 [31merror[39m: Error: Cannot find module './routes/settings'
+Require stack:
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:19:18)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 08:57:16 [31merror[39m: Error: Cannot find module './routes/settings'
+Require stack:
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:19:18)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 08:57:35 [31merror[39m: Error: Cannot find module './routes/auth'
+Require stack:
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:20:20)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-02 08:58:01 [31merror[39m: ReferenceError: products is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:162:34)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 08:58:32 [31merror[39m: ReferenceError: products is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:162:34)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 08:59:10 [31merror[39m: ReferenceError: notFound is not defined
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:180:9)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:170:5)
+    at node:internal/main/run_main_module:36:49
+2025-08-02 09:00:11 [31merror[39m: Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:02:48 [31merror[39m: Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:03:03 [31merror[39m: Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:03:08 [31merror[39m: Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:03:17 [31merror[39m: Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:03:20 [31merror[39m: Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:03:25 [31merror[39m: Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:04:17 [31merror[39m: Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:04:54 [31merror[39m: Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:05:06 [31merror[39m: Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:05:12 [31merror[39m: Error: listen EADDRINUSE: address already in use :::5000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:05:55 [31merror[39m: Error: listen EADDRINUSE: address already in use :::6000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:06:00 [31merror[39m: Error: listen EADDRINUSE: address already in use :::6000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:06:50 [31merror[39m: Error: listen EADDRINUSE: address already in use :::6000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:09:04 [31merror[39m: Error: listen EADDRINUSE: address already in use :::6000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:09:24 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:09:30 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:09:36 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:10:22 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:11:47 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:28:13 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:35:37 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:35:59 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:36:21 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7000
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:39:02 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7001
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:39:11 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7001
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:48:28 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7002
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:49:15 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7003
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:51:06 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7003
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-08-02 09:52:03 [31merror[39m: Error: listen EADDRINUSE: address already in use :::7004
+    at Server.setupListenHandle [as _listen2] (node:net:1907:16)
+    at listenInCluster (node:net:1964:12)
+    at Server.listen (node:net:2066:7)
+    at Function.listen (D:\AA Work\Ecom\backend\node_modules\express\lib\application.js:635:24)
+    at D:\AA Work\Ecom\backend\server.js:100:22
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)

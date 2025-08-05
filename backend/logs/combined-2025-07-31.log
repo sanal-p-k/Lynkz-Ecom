@@ -1,0 +1,152 @@
+2025-07-31 00:10:52 [31merror[39m: TypeError [ERR_INVALID_ARG_TYPE]: The "original" argument must be of type function. Received undefined
+    at promisify (node:internal/util:401:3)
+    at new RedisClient (D:\AA Work\Ecom\backend\utils\redis.js:34:28)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\utils\redis.js:159:21)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-07-31 00:13:16 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-07-31 00:13:16 [31merror[39m: Error: Cannot find module './reviews'
+Require stack:
+- D:\AA Work\Ecom\backend\routes\v1\products.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\products.js:18:22)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-07-31 00:14:29 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-07-31 00:14:29 [31merror[39m: Error: Cannot find module '../../controllers/v1/reviews'
+Require stack:
+- D:\AA Work\Ecom\backend\routes\v1\reviews.js
+- D:\AA Work\Ecom\backend\routes\v1\products.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\reviews.js:11:5)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-07-31 00:17:33 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-07-31 00:17:33 [31merror[39m: Error: Cannot find module '../../utils/fileUpload'
+Require stack:
+- D:\AA Work\Ecom\backend\controllers\v1\users.js
+- D:\AA Work\Ecom\backend\routes\v1\users.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\controllers\v1\users.js:9:36)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-07-31 00:20:31 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-07-31 00:20:31 [31merror[39m: Error: Cannot find module 'speakeasy'
+Require stack:
+- D:\AA Work\Ecom\backend\utils\2fa.js
+- D:\AA Work\Ecom\backend\controllers\v1\users.js
+- D:\AA Work\Ecom\backend\routes\v1\users.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\utils\2fa.js:1:19)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-07-31 00:21:27 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-07-31 00:21:27 [31merror[39m: Error: Cannot find module 'qrcode'
+Require stack:
+- D:\AA Work\Ecom\backend\utils\2fa.js
+- D:\AA Work\Ecom\backend\controllers\v1\users.js
+- D:\AA Work\Ecom\backend\routes\v1\users.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\utils\2fa.js:2:16)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-07-31 00:22:03 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-07-31 00:22:03 [31merror[39m: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\users.js:36:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-07-31 00:26:37 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-07-31 00:26:38 [31merror[39m: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\users.js:36:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-07-31 00:29:18 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-07-31 00:29:18 [31merror[39m: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\users.js:36:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-07-31 00:30:04 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-07-31 00:30:05 [31merror[39m: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\users.js:38:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-07-31 00:31:35 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-07-31 00:31:35 [31merror[39m: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\users.js:38:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)

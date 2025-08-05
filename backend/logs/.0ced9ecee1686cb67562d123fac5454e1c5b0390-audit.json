@@ -1,0 +1,25 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "logs\\.0ced9ecee1686cb67562d123fac5454e1c5b0390-audit.json",
+    "files": [
+        {
+            "date": 1753900852124,
+            "name": "logs\\combined-2025-07-31.log",
+            "hash": "ea132577b0a050ef0d6d19eb2d8e4bd4104f7acaf24bef10d93d24f5ca98e40b"
+        },
+        {
+            "date": 1754061725573,
+            "name": "logs\\combined-2025-08-01.log",
+            "hash": "a96da9d7b6670a5f8454bd95099c363d0f39c41dcbba08796efca30fbaa7a381"
+        },
+        {
+            "date": 1754073049183,
+            "name": "logs\\combined-2025-08-02.log",
+            "hash": "946856c7e5ba807791f9e2a4bbbe868c9d112cabec05c7a3bff1c51d069ec8c2"
+        }
+    ],
+    "hashType": "sha256"
+}

@@ -1,0 +1,285 @@
+2025-08-01 20:52:06 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 20:52:06 [31merror[39m: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\users.js:38:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-08-01 20:53:22 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 20:53:22 [31merror[39m: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\users.js:38:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-08-01 20:53:51 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 20:53:51 [31merror[39m: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\users.js:38:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-08-01 20:54:56 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 20:54:56 [31merror[39m: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\users.js:38:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-08-01 20:56:23 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 20:56:23 [31merror[39m: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\users.js:38:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-08-01 20:56:38 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 20:56:38 [31merror[39m: Error: Route.get() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as get] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\users.js:38:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-08-01 20:59:03 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 20:59:03 [31merror[39m: Error: Cannot find module '../../controllers/v1/orders'
+Require stack:
+- D:\AA Work\Ecom\backend\routes\v1\orders.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\orders.js:16:5)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-01 20:59:16 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 20:59:16 [31merror[39m: Error: Cannot find module '../../controllers/v1/orders'
+Require stack:
+- D:\AA Work\Ecom\backend\routes\v1\orders.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\orders.js:16:5)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-01 21:02:14 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 21:02:14 [31merror[39m: Error: Cannot find module './routes/v1/storeSettings'
+Require stack:
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:25:18)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-01 21:10:56 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 21:10:56 [31merror[39m: Error: Cannot find module './routes/v1/storeSettings'
+Require stack:
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:25:18)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-01 21:15:44 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 21:15:44 [31merror[39m: Error: Cannot find module './routes/v1/payments'
+Require stack:
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\server.js:26:18)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-01 21:16:13 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 21:16:13 [31merror[39m: Error: Cannot find module '../../controllers/v1/payments'
+Require stack:
+- D:\AA Work\Ecom\backend\routes\v1\payments.js
+- D:\AA Work\Ecom\backend\server.js
+    at Function._resolveFilename (node:internal/modules/cjs/loader:1249:15)
+    at Function._load (node:internal/modules/cjs/loader:1075:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+    at require (node:internal/modules/helpers:141:16)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\payments.js:20:5)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+2025-08-01 21:20:48 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 21:20:48 [31merror[39m: Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as post] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\auth.js:15:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-08-01 21:21:04 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 21:21:04 [31merror[39m: Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as post] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\auth.js:15:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-08-01 21:21:56 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 21:21:56 [31merror[39m: Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as post] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\auth.js:15:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-08-01 21:26:06 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 21:26:06 [31merror[39m: Error: Route.post() requires a callback function but got a [object Undefined]
+    at Route.<computed> [as post] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\route.js:216:15)
+    at proto.<computed> [as post] (D:\AA Work\Ecom\backend\node_modules\express\lib\router\index.js:521:19)
+    at Object.<anonymous> (D:\AA Work\Ecom\backend\routes\v1\auth.js:15:8)
+    at Module._compile (node:internal/modules/cjs/loader:1546:14)
+    at Object..js (node:internal/modules/cjs/loader:1689:10)
+    at Module.load (node:internal/modules/cjs/loader:1318:32)
+    at Function._load (node:internal/modules/cjs/loader:1128:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:218:24)
+    at Module.require (node:internal/modules/cjs/loader:1340:12)
+2025-08-01 21:29:52 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 21:29:53 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 21:29:53 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 21:32:10 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 21:32:11 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 21:32:11 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 21:32:27 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 21:32:27 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 21:32:27 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 21:32:37 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 21:32:37 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 21:32:37 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 21:33:17 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 21:33:17 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 21:33:17 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 22:53:34 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 22:53:35 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 22:53:35 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 22:55:10 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 22:55:10 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 22:55:10 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 22:58:08 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 22:58:08 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 22:58:08 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:01:10 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:01:11 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:01:11 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:01:57 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:01:57 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:01:57 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:04:39 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:04:39 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:04:39 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:06:04 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:06:04 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:06:04 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:07:37 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:07:38 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:07:38 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:08:46 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:08:46 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:08:46 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:09:27 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:09:27 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:09:27 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:09:42 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:09:43 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:09:43 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:11:34 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:11:34 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:11:34 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:42:26 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:42:27 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:42:27 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:46:14 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:46:14 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:46:14 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:46:54 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:46:54 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:46:54 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:52:28 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:52:29 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:52:29 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:52:58 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:52:59 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:52:59 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:54:12 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:54:12 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:54:12 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:57:00 [32minfo[39m: 	Redis module loaded successfully
+2025-08-01 23:57:00 [32minfo[39m: 	Connecting to Redis at localhost:6379
+2025-08-01 23:57:00 [33mwarn[39m: 	Redis module not found. Using in-memory fallback.
+2025-08-01 23:57:00 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:57:00 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:59:04 [32minfo[39m: 	Connecting to Redis at localhost:6379
+2025-08-01 23:59:04 [32minfo[39m: 	Server running in development mode on port 5000
+2025-08-01 23:59:04 [32minfo[39m: 	API Documentation available at http://localhost:5000/api-docs
+2025-08-01 23:59:04 [32minfo[39m: 	Successfully connected to Redis
